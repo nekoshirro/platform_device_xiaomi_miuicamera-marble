@@ -1,0 +1,16 @@
+//
+// SPDX-FileCopyrightText: 2027 The Bianca Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "MiuiCameraCloudStub",
+    srcs: ["src/**/*.java"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    certificate: "platform",
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}

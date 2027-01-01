@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.settings.cloud.stub">
+
+    <application
+        android:allowBackup="false"
+        android:directBootAware="true"
+        android:forceQueryable="true"
+        android:hasCode="true"
+        android:label="MiuiCameraCloudStub">
+
+        <provider
+            android:name="com.android.settings.cloud.CloudSettingsProvider"
+            android:authorities="com.android.settings.cloud.CloudSettings"
+            android:exported="true"
+            android:initOrder="100" />
+    </application>
+</manifest>

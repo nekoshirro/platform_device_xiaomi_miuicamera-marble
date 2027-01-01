@@ -9,6 +9,7 @@ $(call inherit-product, vendor/xiaomi/miuicamera-marble/miuicamera-marble-vendor
 
 # Overlays
 PRODUCT_PACKAGES += \
+    MiuiCameraCloudStub \
     MiuiCameraOverlay
 
 # Public libraries
